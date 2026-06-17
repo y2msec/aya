@@ -1,0 +1,248 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}
+
+.toolbar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--vscode-panel-border, #333);
+  font-size: 12px;
+}
+
+.pkgPicker {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.pkgInput {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 6px;
+  font-size: 12px;
+  font-family: var(--vscode-editor-font-family, monospace);
+}
+
+.pkgSelect {
+  flex: 1;
+  min-width: 0;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+.workspace {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.tree {
+  width: 300px;
+  flex-shrink: 0;
+  overflow: auto;
+  border-right: 1px solid var(--vscode-panel-border, #333);
+  font-family: var(--vscode-editor-font-family, monospace);
+  font-size: 11px;
+  user-select: none;
+}
+
+.treeNode {
+  display: flex;
+  align-items: center;
+  padding: 1px 4px;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &:hover {
+    background: var(--vscode-list-hoverBackground, #2a2d2e);
+  }
+
+  &.selected {
+    background: var(--vscode-list-activeSelectionBackground, #094771);
+    color: var(--vscode-list-activeSelectionForeground, #fff);
+  }
+}
+
+.toggle {
+  width: 12px;
+  text-align: center;
+  color: var(--vscode-descriptionForeground, #888);
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hint {
+  margin-left: 6px;
+  color: var(--vscode-descriptionForeground, #888);
+  font-size: 10px;
+}
+
+.right {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tabStrip {
+  flex-shrink: 0;
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--vscode-panel-border, #333);
+  background: var(--vscode-editorGroupHeader-tabsBackground, #252526);
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  border-right: 1px solid var(--vscode-panel-border, #333);
+  cursor: pointer;
+  white-space: nowrap;
+  background: var(--vscode-tab-inactiveBackground, #2d2d2d);
+
+  &.activeTab {
+    background: var(--vscode-tab-activeBackground, #1e1e1e);
+  }
+
+  &:hover .closeBtn {
+    visibility: visible;
+  }
+}
+
+.closeBtn {
+  visibility: hidden;
+  width: 14px;
+  height: 14px;
+  line-height: 12px;
+  text-align: center;
+  font-size: 12px;
+  border-radius: 3px;
+
+  &:hover {
+    background: var(--vscode-list-hoverBackground, #2a2d2e);
+  }
+}
+
+.viewer {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+
+.codePane {
+  padding: 8px;
+  font-family: var(--vscode-editor-font-family, monospace);
+  font-size: 11px;
+  white-space: pre;
+  margin: 0;
+}
+
+.highlight {
+  background: rgba(255, 255, 0, 0.3);
+  outline: 1px solid rgba(255, 255, 0, 0.6);
+}
+
+.empty {
+  padding: 16px;
+  color: var(--vscode-descriptionForeground, #888);
+  font-size: 12px;
+}
+
+.error {
+  padding: 12px;
+  color: var(--vscode-errorForeground, #f48771);
+  font-size: 12px;
+  white-space: pre-wrap;
+}
+
+.imageWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: var(--vscode-editor-background, #1e1e1e);
+
+  img {
+    max-width: 95%;
+    max-height: 95%;
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+.section {
+  padding: 12px;
+
+  h3 {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+  }
+}
+
+.kvTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+
+  td, th {
+    padding: 2px 6px;
+    border-bottom: 1px solid var(--vscode-panel-border, #333);
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    color: var(--vscode-descriptionForeground, #aaa);
+    font-weight: 600;
+  }
+}
+
+.searchInputRow {
+  display: flex;
+  gap: 6px;
+  padding: 8px;
+  border-bottom: 1px solid var(--vscode-panel-border, #333);
+}
+
+.barchart {
+  display: flex;
+  height: 24px;
+  border: 1px solid var(--vscode-panel-border, #333);
+  margin-bottom: 12px;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.barseg {
+  height: 100%;
+  position: relative;
+
+  &:hover::after {
+    content: attr(data-label);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--vscode-editor-background, #1e1e1e);
+    padding: 2px 6px;
+    border: 1px solid var(--vscode-panel-border, #333);
+    z-index: 10;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+}

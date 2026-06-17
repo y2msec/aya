@@ -1,0 +1,23 @@
+node_modules/
+dist/
+release/
+
+# resources/: ignore large downloaded binaries (adb, scrcpy.jar, aya.dex,
+# and the jadx/apktool toolchain fetched by `npm run static-tools`), but keep
+# the source assets that ship with the repo.
+resources/*
+!resources/proxy/
+!resources/static/
+resources/static/*
+!resources/static/library-fingerprints.json
+
+.gradle/
+.idea/
+server/**/build/
+local.properties
+
+build/*.provisionprofile
+
+# OS / editor junk
+.DS_Store
+Thumbs.db

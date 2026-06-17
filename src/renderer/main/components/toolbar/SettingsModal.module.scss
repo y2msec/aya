@@ -1,0 +1,15 @@
+.settings {
+  :global(.luna-setting-item) {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+.mcpHint {
+  font-size: 12px;
+  line-height: 1.45;
+  opacity: 0.85;
+  margin: 8px 0 4px;
+  white-space: pre-line;
+  color: inherit;
+}

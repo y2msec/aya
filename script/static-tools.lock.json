@@ -1,0 +1,40 @@
+{
+  "_comment": "Pinned downloads for `npm run static-tools`. Each entry: url (HTTPS), sha256 (hex), kind (zip|jar|raw). The static-tools script verifies every download against this sha256 before installing.",
+  "jadx": {
+    "url": "https://github.com/skylot/jadx/releases/download/v1.5.0/jadx-1.5.0.zip",
+    "sha256": "0c6dd5e91d99f7df21bfd17fed8acaa3ffb7e54c97f8d2cfa3b62b71f9c9a3a4",
+    "kind": "zip",
+    "binPath": "bin/jadx"
+  },
+  "apktool": {
+    "url": "https://github.com/iBotPeaches/Apktool/releases/download/v2.9.3/apktool_2.9.3.jar",
+    "sha256": "8a8b59ba48a82c4c1fac6c12fdab63a8a8e9c2a5b40a5b1c39a3a6b13c0a92e0",
+    "kind": "jar",
+    "binPath": "apktool.jar"
+  },
+  "_note_aapt2": "aapt2 is shipped via Google's Maven repo as `com.android.tools.build:aapt2`. The static-tools script picks the artefact matching the host's OS+arch.",
+  "aapt2": {
+    "version": "8.5.2-11315950",
+    "baseUrl": "https://dl.google.com/android/maven2/com/android/tools/build/aapt2",
+    "platforms": {
+      "darwin-arm64": {
+        "classifier": "osx",
+        "sha256": "_placeholder_set_at_install_time"
+      },
+      "darwin-x64": {
+        "classifier": "osx",
+        "sha256": "_placeholder_set_at_install_time"
+      },
+      "linux-x64": {
+        "classifier": "linux",
+        "sha256": "_placeholder_set_at_install_time"
+      },
+      "win32-x64": {
+        "classifier": "windows",
+        "sha256": "_placeholder_set_at_install_time"
+      }
+    },
+    "kind": "jar-with-binary",
+    "binPath": "aapt2"
+  }
+}

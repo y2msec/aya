@@ -1,0 +1,252 @@
+{
+  "_comment": "Library fingerprints for aya_apk_composition (CLAUDE.md §6.5). Each library has a list of class-prefix signatures we look for in the DEX class list, plus an optional `versionFrom` regex capturing a version stamp from a class name. Hand-curated; favour conservative over comprehensive.",
+  "libraries": [
+    {
+      "name": "OkHttp",
+      "signatures": ["okhttp3."],
+      "versionFrom": "okhttp3\\.internal\\.Version_(\\d+_\\d+_\\d+)"
+    },
+    {
+      "name": "Retrofit",
+      "signatures": ["retrofit2."]
+    },
+    {
+      "name": "OkIO",
+      "signatures": ["okio."]
+    },
+    {
+      "name": "Glide",
+      "signatures": ["com.bumptech.glide."]
+    },
+    {
+      "name": "Coil",
+      "signatures": ["coil."]
+    },
+    {
+      "name": "Picasso",
+      "signatures": ["com.squareup.picasso."]
+    },
+    {
+      "name": "Jetpack Compose",
+      "signatures": [
+        "androidx.compose.runtime.",
+        "androidx.compose.foundation.",
+        "androidx.compose.material.",
+        "androidx.compose.material3.",
+        "androidx.compose.ui."
+      ]
+    },
+    {
+      "name": "Hilt",
+      "signatures": ["dagger.hilt.", "androidx.hilt."]
+    },
+    {
+      "name": "Dagger 2",
+      "signatures": ["dagger."]
+    },
+    {
+      "name": "Koin",
+      "signatures": ["org.koin."]
+    },
+    {
+      "name": "WorkManager",
+      "signatures": ["androidx.work."]
+    },
+    {
+      "name": "Room",
+      "signatures": ["androidx.room."]
+    },
+    {
+      "name": "Navigation",
+      "signatures": ["androidx.navigation."]
+    },
+    {
+      "name": "Lifecycle",
+      "signatures": ["androidx.lifecycle."]
+    },
+    {
+      "name": "DataStore",
+      "signatures": ["androidx.datastore."]
+    },
+    {
+      "name": "Paging 3",
+      "signatures": ["androidx.paging."]
+    },
+    {
+      "name": "Kotlin Coroutines",
+      "signatures": ["kotlinx.coroutines."]
+    },
+    {
+      "name": "Kotlinx Serialization",
+      "signatures": ["kotlinx.serialization."]
+    },
+    {
+      "name": "Gson",
+      "signatures": ["com.google.gson."]
+    },
+    {
+      "name": "Moshi",
+      "signatures": ["com.squareup.moshi."]
+    },
+    {
+      "name": "Jackson",
+      "signatures": ["com.fasterxml.jackson."]
+    },
+    {
+      "name": "RxJava 2",
+      "signatures": ["io.reactivex."]
+    },
+    {
+      "name": "RxJava 3",
+      "signatures": ["io.reactivex.rxjava3."]
+    },
+    {
+      "name": "RxAndroid",
+      "signatures": ["io.reactivex.android.", "io.reactivex.rxjava3.android."]
+    },
+    {
+      "name": "Firebase Core",
+      "signatures": ["com.google.firebase.FirebaseApp", "com.google.firebase.platforminfo.", "com.google.firebase.components."]
+    },
+    {
+      "name": "Firebase Crashlytics",
+      "signatures": ["com.google.firebase.crashlytics."]
+    },
+    {
+      "name": "Firebase Analytics",
+      "signatures": ["com.google.firebase.analytics."]
+    },
+    {
+      "name": "Firebase Messaging",
+      "signatures": ["com.google.firebase.messaging."]
+    },
+    {
+      "name": "Firebase Auth",
+      "signatures": ["com.google.firebase.auth."]
+    },
+    {
+      "name": "Firebase Firestore",
+      "signatures": ["com.google.firebase.firestore."]
+    },
+    {
+      "name": "Google Play Services Base",
+      "signatures": ["com.google.android.gms.common."]
+    },
+    {
+      "name": "Google Play Services Auth",
+      "signatures": ["com.google.android.gms.auth."]
+    },
+    {
+      "name": "Google Play Services Location",
+      "signatures": ["com.google.android.gms.location."]
+    },
+    {
+      "name": "Google Play Services Maps",
+      "signatures": ["com.google.android.gms.maps."]
+    },
+    {
+      "name": "AdMob / Mobile Ads",
+      "signatures": ["com.google.android.gms.ads.", "com.google.android.gms.internal.ads."]
+    },
+    {
+      "name": "Crashlytics (legacy)",
+      "signatures": ["com.crashlytics.android."]
+    },
+    {
+      "name": "Sentry",
+      "signatures": ["io.sentry."]
+    },
+    {
+      "name": "Bugsnag",
+      "signatures": ["com.bugsnag.android."]
+    },
+    {
+      "name": "AppCenter",
+      "signatures": ["com.microsoft.appcenter."]
+    },
+    {
+      "name": "AppsFlyer",
+      "signatures": ["com.appsflyer."]
+    },
+    {
+      "name": "Adjust",
+      "signatures": ["com.adjust.sdk."]
+    },
+    {
+      "name": "Branch",
+      "signatures": ["io.branch."]
+    },
+    {
+      "name": "Segment",
+      "signatures": ["com.segment.analytics."]
+    },
+    {
+      "name": "Mixpanel",
+      "signatures": ["com.mixpanel.android."]
+    },
+    {
+      "name": "Amplitude",
+      "signatures": ["com.amplitude.api.", "com.amplitude.android."]
+    },
+    {
+      "name": "OneSignal",
+      "signatures": ["com.onesignal."]
+    },
+    {
+      "name": "Stripe",
+      "signatures": ["com.stripe.android."]
+    },
+    {
+      "name": "Square In-App Payments",
+      "signatures": ["sqip."]
+    },
+    {
+      "name": "Braze",
+      "signatures": ["com.braze.", "com.appboy."]
+    },
+    {
+      "name": "React Native",
+      "signatures": ["com.facebook.react."]
+    },
+    {
+      "name": "Flutter",
+      "signatures": ["io.flutter."]
+    },
+    {
+      "name": "Cordova",
+      "signatures": ["org.apache.cordova."]
+    },
+    {
+      "name": "Capacitor",
+      "signatures": ["com.getcapacitor."]
+    },
+    {
+      "name": "Xamarin",
+      "signatures": ["mono.android."]
+    },
+    {
+      "name": "Unity",
+      "signatures": ["com.unity3d.player."]
+    },
+    {
+      "name": "ExoPlayer",
+      "signatures": ["com.google.android.exoplayer2.", "androidx.media3."]
+    },
+    {
+      "name": "LeakCanary",
+      "signatures": ["leakcanary.", "com.squareup.leakcanary."]
+    },
+    {
+      "name": "Timber",
+      "signatures": ["timber.log."]
+    },
+    {
+      "name": "EventBus",
+      "signatures": ["org.greenrobot.eventbus."]
+    },
+    {
+      "name": "ButterKnife",
+      "signatures": ["butterknife."]
+    }
+  ]
+}
